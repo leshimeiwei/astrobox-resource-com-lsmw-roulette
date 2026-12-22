@@ -1,0 +1,39 @@
+{
+  "item": {
+    "id": "com.lsmw.roulette",
+    "restype": "quick_app",
+    "name": "恶魔轮盘赌",
+    "description": "一款带惊悚氛围的单机回合制策略游戏。观察线索、规划道具，连赢三轮即可通关。支持紧凑和沉浸两种演出节奏，可随时暂停。\n\n适用于国行 REDMI Watch 6。通过爱发电一次购买，回到 AstroBox 验证后安装；安装后可离线游玩。无真实投注、充值或现金兑换。\n\n含虚构惊悚与危险情节，请勿模仿。本作为《Buckshot Roulette》的非官方手表适配版。",
+    "preview": [
+      "media/01_table.jpg",
+      "media/02_count.jpg",
+      "media/03_case.jpg",
+      "media/04_lens.jpg",
+      "media/05_pause.jpg",
+      "media/06_settings.jpg",
+      "media/07_rights.jpg"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.jpg",
+    "author": [
+      {
+        "name": "leshimeiwei",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmrw6": {
+      "version": "0.4.5",
+      "file_name": "downloads/Roulette_Watch6_0.4.5.rpk",
+      "versionCode": 9
+    }
+  },
+  "ext": {
+    "nsfw": {
+      "reason": "含虚构惊悚与枪击情节，可能引起不适，请勿模仿。"
+    },
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
