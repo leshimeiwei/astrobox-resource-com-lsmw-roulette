@@ -27,10 +27,14 @@
   "links": [],
   "downloads": {
     "xmrw6": {
-      "version": "0.4.6",
-      "file_name": "downloads/Roulette_Large_Rect_0.4.6.rpk",
-      "versionCode": 10,
+      "version": "0.4.7",
+      "file_name": "downloads/Roulette_Large_Rect_0.4.7.rpk",
+      "versionCode": 11,
       "updatelogs": [
+        {
+          "version": "0.4.7",
+          "content": "优化11款机型画面比例、触控与道具布局，修复手环黑边、圆屏遮挡和文字截断。\n修复存档与后台恢复问题，优化动画性能和包体大小。\n保留原有购买权益。"
+        },
         {
           "version": "0.4.6",
           "content": "新增10款大屏机型适配，共支持11款设备。\n优化圆屏及手环布局，保留原有购买权益。"
@@ -38,54 +42,154 @@
       ]
     },
     "xmrw5": {
-      "version": "0.4.6",
-      "file_name": "downloads/Roulette_Large_Rect_0.4.6.rpk",
-      "versionCode": 10
+      "version": "0.4.7",
+      "file_name": "downloads/Roulette_Large_Rect_0.4.7.rpk",
+      "versionCode": 11,
+      "updatelogs": [
+        {
+          "version": "0.4.7",
+          "content": "优化11款机型画面比例、触控与道具布局，修复手环黑边、圆屏遮挡和文字截断。\n修复存档与后台恢复问题，优化动画性能和包体大小。\n保留原有购买权益。"
+        },
+        {
+          "version": "0.4.6",
+          "content": "新增10款大屏机型适配，共支持11款设备。\n优化圆屏及手环布局，保留原有购买权益。"
+        }
+      ]
     },
     "xmrw5xring": {
-      "version": "0.4.6",
-      "file_name": "downloads/Roulette_Large_Rect_0.4.6.rpk",
-      "versionCode": 10
+      "version": "0.4.7",
+      "file_name": "downloads/Roulette_Large_Rect_0.4.7.rpk",
+      "versionCode": 11,
+      "updatelogs": [
+        {
+          "version": "0.4.7",
+          "content": "优化11款机型画面比例、触控与道具布局，修复手环黑边、圆屏遮挡和文字截断。\n修复存档与后台恢复问题，优化动画性能和包体大小。\n保留原有购买权益。"
+        },
+        {
+          "version": "0.4.6",
+          "content": "新增10款大屏机型适配，共支持11款设备。\n优化圆屏及手环布局，保留原有购买权益。"
+        }
+      ]
     },
     "xmb10p": {
-      "version": "0.4.6",
-      "file_name": "downloads/Roulette_Large_Band_0.4.6.rpk",
-      "versionCode": 10
+      "version": "0.4.7",
+      "file_name": "downloads/Roulette_Large_Band_0.4.7.rpk",
+      "versionCode": 11,
+      "updatelogs": [
+        {
+          "version": "0.4.7",
+          "content": "优化11款机型画面比例、触控与道具布局，修复手环黑边、圆屏遮挡和文字截断。\n修复存档与后台恢复问题，优化动画性能和包体大小。\n保留原有购买权益。"
+        },
+        {
+          "version": "0.4.6",
+          "content": "新增10款大屏机型适配，共支持11款设备。\n优化圆屏及手环布局，保留原有购买权益。"
+        }
+      ]
     },
     "xmb9p": {
-      "version": "0.4.6",
-      "file_name": "downloads/Roulette_Large_Band_0.4.6.rpk",
-      "versionCode": 10
+      "version": "0.4.7",
+      "file_name": "downloads/Roulette_Large_Band_0.4.7.rpk",
+      "versionCode": 11,
+      "updatelogs": [
+        {
+          "version": "0.4.7",
+          "content": "优化11款机型画面比例、触控与道具布局，修复手环黑边、圆屏遮挡和文字截断。\n修复存档与后台恢复问题，优化动画性能和包体大小。\n保留原有购买权益。"
+        },
+        {
+          "version": "0.4.6",
+          "content": "新增10款大屏机型适配，共支持11款设备。\n优化圆屏及手环布局，保留原有购买权益。"
+        }
+      ]
     },
     "xmws3": {
-      "version": "0.4.6",
-      "file_name": "downloads/Roulette_Large_Round_0.4.6.rpk",
-      "versionCode": 10
+      "version": "0.4.7",
+      "file_name": "downloads/Roulette_Large_Round_0.4.7.rpk",
+      "versionCode": 11,
+      "updatelogs": [
+        {
+          "version": "0.4.7",
+          "content": "优化11款机型画面比例、触控与道具布局，修复手环黑边、圆屏遮挡和文字截断。\n修复存档与后台恢复问题，优化动画性能和包体大小。\n保留原有购买权益。"
+        },
+        {
+          "version": "0.4.6",
+          "content": "新增10款大屏机型适配，共支持11款设备。\n优化圆屏及手环布局，保留原有购买权益。"
+        }
+      ]
     },
     "xmws4xring": {
-      "version": "0.4.6",
-      "file_name": "downloads/Roulette_Large_Round_0.4.6.rpk",
-      "versionCode": 10
+      "version": "0.4.7",
+      "file_name": "downloads/Roulette_Large_Round_0.4.7.rpk",
+      "versionCode": 11,
+      "updatelogs": [
+        {
+          "version": "0.4.7",
+          "content": "优化11款机型画面比例、触控与道具布局，修复手环黑边、圆屏遮挡和文字截断。\n修复存档与后台恢复问题，优化动画性能和包体大小。\n保留原有购买权益。"
+        },
+        {
+          "version": "0.4.6",
+          "content": "新增10款大屏机型适配，共支持11款设备。\n优化圆屏及手环布局，保留原有购买权益。"
+        }
+      ]
     },
     "xmws441": {
-      "version": "0.4.6",
-      "file_name": "downloads/Roulette_Large_Round_0.4.6.rpk",
-      "versionCode": 10
+      "version": "0.4.7",
+      "file_name": "downloads/Roulette_Large_Round_0.4.7.rpk",
+      "versionCode": 11,
+      "updatelogs": [
+        {
+          "version": "0.4.7",
+          "content": "优化11款机型画面比例、触控与道具布局，修复手环黑边、圆屏遮挡和文字截断。\n修复存档与后台恢复问题，优化动画性能和包体大小。\n保留原有购买权益。"
+        },
+        {
+          "version": "0.4.6",
+          "content": "新增10款大屏机型适配，共支持11款设备。\n优化圆屏及手环布局，保留原有购买权益。"
+        }
+      ]
     },
     "xmws4": {
-      "version": "0.4.6",
-      "file_name": "downloads/Roulette_Large_Round_0.4.6.rpk",
-      "versionCode": 10
+      "version": "0.4.7",
+      "file_name": "downloads/Roulette_Large_Round_0.4.7.rpk",
+      "versionCode": 11,
+      "updatelogs": [
+        {
+          "version": "0.4.7",
+          "content": "优化11款机型画面比例、触控与道具布局，修复手环黑边、圆屏遮挡和文字截断。\n修复存档与后台恢复问题，优化动画性能和包体大小。\n保留原有购买权益。"
+        },
+        {
+          "version": "0.4.6",
+          "content": "新增10款大屏机型适配，共支持11款设备。\n优化圆屏及手环布局，保留原有购买权益。"
+        }
+      ]
     },
     "xmws541": {
-      "version": "0.4.6",
-      "file_name": "downloads/Roulette_Large_Round_0.4.6.rpk",
-      "versionCode": 10
+      "version": "0.4.7",
+      "file_name": "downloads/Roulette_Large_Round_0.4.7.rpk",
+      "versionCode": 11,
+      "updatelogs": [
+        {
+          "version": "0.4.7",
+          "content": "优化11款机型画面比例、触控与道具布局，修复手环黑边、圆屏遮挡和文字截断。\n修复存档与后台恢复问题，优化动画性能和包体大小。\n保留原有购买权益。"
+        },
+        {
+          "version": "0.4.6",
+          "content": "新增10款大屏机型适配，共支持11款设备。\n优化圆屏及手环布局，保留原有购买权益。"
+        }
+      ]
     },
     "xmws5": {
-      "version": "0.4.6",
-      "file_name": "downloads/Roulette_Large_Round_0.4.6.rpk",
-      "versionCode": 10
+      "version": "0.4.7",
+      "file_name": "downloads/Roulette_Large_Round_0.4.7.rpk",
+      "versionCode": 11,
+      "updatelogs": [
+        {
+          "version": "0.4.7",
+          "content": "优化11款机型画面比例、触控与道具布局，修复手环黑边、圆屏遮挡和文字截断。\n修复存档与后台恢复问题，优化动画性能和包体大小。\n保留原有购买权益。"
+        },
+        {
+          "version": "0.4.6",
+          "content": "新增10款大屏机型适配，共支持11款设备。\n优化圆屏及手环布局，保留原有购买权益。"
+        }
+      ]
     }
   },
   "ext": {
